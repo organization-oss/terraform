@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "repository": "gardusi-gustavo/package-terraform",
+  "repository": "organization-oss/package-terraform",
   "status": "staged",
   "bootstrapped_at": "2026-11-09T23:24:50Z",
   "security": {
